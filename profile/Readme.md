@@ -20,6 +20,6 @@ Du findest dieses Projekt gut und willst uns dabei unterstützen? Kontaktiere un
 
 ---
 
-*Interessiert an Neuerungen unserer Software oder Einblicke in unseren Prozess? Schau gerne bei unserem [Blog](https://texisoft.com/blog) vorbei.*
+*Interessiert an Neuerungen unserer Software oder Einblicke in unseren Prozess? Schau gerne bei unserem [Blog](https://blog.texisoft.com) vorbei.*
 
-###### 2025 - texisoft. All rights reserved.
+###### 2026 - texisoft. All rights reserved.
