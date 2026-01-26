@@ -9,7 +9,7 @@ Wir glauben an Open-Source. Unsere öffentlichen Repositories findest du hier.
 
 ## Kontakt
 - Website > www.texisoft.com
-- E-Mail > contact@texisoft.com
+- E-Mail > support@texisoft.com
 - LinkedIn > soon
 - Instagram > soon
 - Twitter > soon
